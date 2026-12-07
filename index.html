@@ -3,16 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>موقعي</title>
+<title>موقعي البحثي | Final Task</title>
 <style>
-body { font-family: sans-serif; text-align: center; padding: 50px; background: #f5f5f5; }
-h1 { color: #6c5ce7; }
-button { background: #6c5ce7; color: white; border: none; padding: 12px 25px; border-radius: 10px; font-size: 18px; }
+body{font-family:'Segoe UI',Tahoma,sans-serif;background:#fff5f8;color:#333;margin:0;padding:0;line-height:1.8;text-align:center;transition:background .5s}
+header{background:linear-gradient(135deg,#ff6b9d,#ff9a8b);color:white;padding:40px 20px}
+header h1{font-size:32px;margin:0}
+.card{background:white;max-width:700px;margin:25px auto;padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);text-align:right}
+.card h2{color:#e75480}
+button{background:#e75480;color:white;border:none;padding:12px 25px;margin:10px 5px;border-radius:25px;font-size:16px;cursor:pointer}
+button:hover{background:#c7436b}
+#welcomeMsg{display:none;background:#ffe3ec;color:#c7436b;padding:15px;border-radius:10px;margin-top:15px;font-weight:bold;font-size:18px}
+footer{padding:20px;color:#888}
 </style>
 </head>
 <body>
+<header>
 <h1>أهلاً بيكي في موقعي ❤️</h1>
-<p>ده أول موقع عملته على GitHub</p>
-<button>ابدأي</button>
+<p>ده أول موقع عملته على GitHub - Final Task</p>
+</header>
+<div class="card">
+<h2>موضوعي البحثي: تأثير التكنولوجيا على التعليم</h2>
+<p>أصبحت التكنولوجيا جزء أساسي من حياتنا اليومية، وغيّرت طريقة التعلم بشكل كبير. فمن خلال الإنترنت والمنصات التعليمية، أصبح الطالب قادراً على الوصول للمعلومة في أي وقت ومن أي مكان.</p>
+<p>كما ساعدت التكنولوجيا المعلمين على تقديم شرح أكثر تفاعلاً باستخدام الفيديوهات والعروض التقديمية.</p>
+</div>
+<div class="card" style="text-align:center;">
+<h2>جرّبي التفاعل هنا 👇</h2>
+<button onclick="showWelcome()">ابدأي ✨</button>
+<button onclick="changeColor()">غيّري لون الخلفية 🎨</button>
+<button onclick="toggleSection()">إظهار / إخفاء القسم 👁️</button>
+<div id="welcomeMsg">أهلاً بيكي نورتيني في موقعي 💗</div>
+</div>
+<div class="card" id="extraSection">
+<h2>قسم إضافي</h2>
+<p>ده قسم تقدر تظهريه وتخفيه بالزرار اللي فوق.</p>
+</div>
+<footer>عمل الطالبة: شهد | Final Task</footer>
+<script>
+function showWelcome(){var m=document.getElementById("welcomeMsg");m.style.display="block";m.innerText="أهلاً بيكي نورتيني في موقعي 💗 شكراً إنك دخلتي!";}
+var colors=["#fff5f8","#e8f7ff","#eaffea","#fff8e1","#f3e8ff"];var i=0;
+function changeColor(){i=(i+1)%colors.length;document.body.style.backgroundColor=colors[i];}
+function toggleSection(){var s=document.getElementById("extraSection");s.style.display=(s.style.display==="none")?"block":"none";}
+</script>
 </body>
 </html>
